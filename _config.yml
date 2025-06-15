@@ -1,0 +1,7 @@
+title: 課題演習B3
+description: 課題演習B3
+markdown: kramdown
+
+kramdown:
+  footnote_nr: 1
+  show_warnings: true
